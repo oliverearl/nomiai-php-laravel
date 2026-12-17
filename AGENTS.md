@@ -95,7 +95,7 @@ Config can be published: `php artisan vendor:publish --tag="nomiai-php-laravel-c
 ## Version Support Matrix
 
 - PHP: `^8.3` (requires JSON extension)
-- Laravel: `^11.0 || ^12.0 || ^13.0`
+- Laravel: `^12.0 || ^13.0`
 - Base SDK: `oliverearl/nomiai-php` `^v1.0.3`
 
 Check `composer.json` before adding new dependencies or changing minimum versions.

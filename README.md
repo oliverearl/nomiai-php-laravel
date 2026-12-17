@@ -8,7 +8,8 @@
 This is a wrapper for the [Nomi.ai PHP library](https://github.com/oliverearl/nomiai-php) for easy integration into
 Laravel applications. [Nomi.ai](https://www.nomi.ai) is a companionship application that uses artificial intelligence.
 
-You will need at least PHP 8.3 with the JSON extension, and Laravel 11 or above.
+Requires PHP 8.3 or later with the JSON extension and Laravel 12 or 13.
+PHP 8.6 is tested with Laravel 13.
 
 ## Installation
 
