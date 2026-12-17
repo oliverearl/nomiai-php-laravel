@@ -12,7 +12,7 @@ Please be respectful and constructive in all interactions with the project and i
 
 - PHP 8.3 or higher with JSON extension
 - Composer
-- Laravel 11, 12, or 13
+- Laravel 12 or 13
 
 ### Installation
 
