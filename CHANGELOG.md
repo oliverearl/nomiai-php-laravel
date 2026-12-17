@@ -2,12 +2,24 @@
 
 All notable changes to `nomiai-php-laravel` will be documented in this file.
 
+## 2.0.0 - 2026-12-17
+
+### Breaking changes
+
+- Laravel 12 is now the minimum supported framework version. The SDK supports Laravel 12 and 13, and Laravel 11 support has been dropped. Upgrade the application to Laravel 12 or 13 before installing this release. (#20)
+
+### Added
+
+- PHP 8.6 support with Laravel 13. The minimum PHP version remains 8.3. CI covers PHP 8.3–8.5 on Laravel 12 and PHP 8.3–8.6 on Laravel 13. (#20)
+
+[Full changelog](https://github.com/oliverearl/nomiai-php-laravel/compare/1.1.4...2.0.0)
+
 ## 1.1.4 - 2026-03-18
 
 ### What's Changed
 
-* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/oliverearl/nomiai-php-laravel/pull/13
-* Bump ramsey/composer-install from 3 to 4 by @dependabot[bot] in https://github.com/oliverearl/nomiai-php-laravel/pull/14
+* Bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/oliverearl/nomiai-php-laravel/pull/13
+* Bump ramsey/composer-install from 3 to 4 by @dependabot\[bot\] in https://github.com/oliverearl/nomiai-php-laravel/pull/14
 * Add Laravel 13 support by @oliverearl in https://github.com/oliverearl/nomiai-php-laravel/pull/15
 * Various improvements, fixes, and OSS improvements by @oliverearl in https://github.com/oliverearl/nomiai-php-laravel/pull/16
 
@@ -17,11 +29,11 @@ All notable changes to `nomiai-php-laravel` will be documented in this file.
 
 ### What's Changed
 
-* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by @dependabot[bot] in https://github.com/oliverearl/nomiai-php-laravel/pull/7
-* Bump aglipanci/laravel-pint-action from 2.5 to 2.6 by @dependabot[bot] in https://github.com/oliverearl/nomiai-php-laravel/pull/8
-* Bump actions/checkout from 4 to 5 by @dependabot[bot] in https://github.com/oliverearl/nomiai-php-laravel/pull/9
-* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot[bot] in https://github.com/oliverearl/nomiai-php-laravel/pull/10
-* Bump actions/checkout from 5 to 6 by @dependabot[bot] in https://github.com/oliverearl/nomiai-php-laravel/pull/11
+* Bump stefanzweifel/git-auto-commit-action from 5 to 6 by @dependabot\[bot\] in https://github.com/oliverearl/nomiai-php-laravel/pull/7
+* Bump aglipanci/laravel-pint-action from 2.5 to 2.6 by @dependabot\[bot\] in https://github.com/oliverearl/nomiai-php-laravel/pull/8
+* Bump actions/checkout from 4 to 5 by @dependabot\[bot\] in https://github.com/oliverearl/nomiai-php-laravel/pull/9
+* Bump stefanzweifel/git-auto-commit-action from 6 to 7 by @dependabot\[bot\] in https://github.com/oliverearl/nomiai-php-laravel/pull/10
+* Bump actions/checkout from 5 to 6 by @dependabot\[bot\] in https://github.com/oliverearl/nomiai-php-laravel/pull/11
 * 8.5 support by @oliverearl in https://github.com/oliverearl/nomiai-php-laravel/pull/12
 
 **Full Changelog**: https://github.com/oliverearl/nomiai-php-laravel/compare/1.1.2...1.1.3
