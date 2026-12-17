@@ -56,7 +56,11 @@ final class LaravelHttpGuzzleAdapter implements ClientInterface
         return $this->convertToPsr7Response($response);
     }
 
-    /** @inheritDoc */
+    /**
+     * Send a request, treating null header values as a request to omit those headers.
+     *
+     * @param array{headers?: array<array-key, string|array<array-key, string>|null>|null, ...} $options
+     */
     public function request(string $method, $uri, array $options = []): ResponseInterface
     {
         // Extract the body and headers from the options.

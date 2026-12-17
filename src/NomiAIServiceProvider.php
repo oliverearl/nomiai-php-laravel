@@ -16,7 +16,7 @@ class NomiAIServiceProvider extends PackageServiceProvider
     /**
      * The version of the Laravel SDK.
      */
-    final public const string VERSION = '1.1.4';
+    final public const string VERSION = '2.0.0';
 
     /**
      * Configure the package.
